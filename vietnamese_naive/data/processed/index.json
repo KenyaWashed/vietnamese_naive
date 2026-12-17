@@ -1,0 +1,13 @@
+{
+  "num_examples": 2,
+  "records_sample": [
+    {
+      "text": "xin chào thế giới",
+      "source": "data/raw/test.txt"
+    },
+    {
+      "text": "hello world",
+      "source": "data/raw/test_en.txt"
+    }
+  ]
+}
